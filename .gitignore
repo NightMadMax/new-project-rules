@@ -7,3 +7,6 @@ CLAUDE.local.md
 .claude/scheduled_tasks.lock
 __pycache__/
 *.py[cod]
+
+# Local Graphify output and cache
+/graphify-out/

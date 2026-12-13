@@ -1,0 +1,12 @@
+# Рабочие каталоги и результаты сборки
+**/.claude/worktrees/
+**/.codex/worktrees/
+**/.workfiles/
+**/.tmp/
+**/.tmp-*/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/build/
+**/dist/
+**/graphify-out/

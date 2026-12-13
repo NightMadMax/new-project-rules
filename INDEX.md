@@ -214,3 +214,20 @@
 | `.github/workflows/ci.yml` | CI: syntax-check и runtime-тесты на каждый push/PR |
 | `.github/workflows/bp-pin-watch.yml` | Scheduled read-only detector drift reviewed Best Practices pin |
 | `.github/workflows/macos-smoke.yml` | Path-triggered и ручной macOS smoke suite |
+
+## Направления работы
+
+- [[docs/guides/user-guide/USER_GUIDE|Руководство]]
+- [[docs/guides/USE_THIS_PROJECT|Как использовать проект]]
+- [[TEMPLATES|Шаблоны]]
+
+## Graphify
+
+Из корня проекта запустите:
+
+```text
+graphify update .
+graphify path "INDEX.md::INDEX.md" "docs/guides/user-guide/USER_GUIDE.md::USER_GUIDE.md" --undirected
+```
+
+Граф и отчёт сохраняются локально в `graphify-out/`. Связывайте итоговые заметки через wikilinks. Правила обхода хранятся в `.graphifyignore`.
